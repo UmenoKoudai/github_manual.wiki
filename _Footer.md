@@ -14,7 +14,9 @@
 ## 説明追加  
 [Add]P84 チーム制作のフローに注意書き追加  
 [GitHub操作説明var2.0.1.pdf](https://github.com/UmenoKoudai/github_manual/files/12929129/GitHub.var2.0.1.pdf)  
-## ページ追加  
+## ページ追加＆修正  
+[Add]P2.P89~P102 ブランチの保護設定について説明を追加  
+[Revise]P2 ブランチの保護設定追加により目次のページ番号修正  
 [GitHub操作説明var2.0.0.pdf](https://github.com/UmenoKoudai/github_manual/files/12929131/GitHub.var2.0.0.pdf)  
 ## 最初  
 [GitHub操作説明var1.0.0.pdf](https://github.com/UmenoKoudai/github_manual/files/12929133/GitHub.var1.0.0.pdf)  
