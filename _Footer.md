@@ -1,6 +1,7 @@
 # ダウンロードアーカイブ  
   
-## AssetStoreToolsについての説明追加  
+## 説明追加  
+[Add]P86 AssetStoreToolsについて注意点追記  
 [GitHub操作説明var3.1.0.pdf](https://github.com/UmenoKoudai/github_manual/files/12929026/GitHub.var3.1.0.pdf)  
 ## 誤字修正  
 [Revise]P3 5GitHubの初期セッティング　→　5gitignore の書き方  
